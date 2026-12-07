@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b11">
+  <meta name="description" content="Edit.Aura — video editing portfolio by Chhavi. Wedding films, reels and cinematic edits.">
+  <title>Edit.Aura | Video Editor Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">▶</span> Edit<span>.</span>Aura</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#work">Portfolio</a><a href="#services">Services</a><a href="#contact" class="nav-cta">Let's Talk ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">VIDEO EDITOR <i>✦</i> STORYTELLER <i>✦</i> CREATIVE MIND</p>
+        <h1>Turning Ideas<br>Into <em>Visual</em> Stories.</h1>
+        <p class="hero-text">I turn meaningful moments and creative ideas into videos people love to watch.</p>
+        <div class="actions"><a class="button primary" href="#work">Explore My Work <span>▶</span></a><a class="button secondary" href="#contact">Let's Connect ↗</a></div>
+        <div class="social-note">WEDDINGS · REELS · CINEMATIC EDITS</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-frame"><div class="hero-image"></div><div class="frame-label">CREATIVE • EMOTIONAL • CINEMATIC</div></div>
+        <div class="hero-sticker">Edit<br>Create<br><b>Inspire ♡</b></div>
+        <div class="floating-star">✦</div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-photo"><div class="photo-placeholder"><span>EA</span><small>YOUR CREATIVE SPACE</small></div></div>
+      <div class="about-copy">
+        <p class="eyebrow">A LITTLE ABOUT ME</p><h2>Hey, I'm <em>Chhavi.</em></h2>
+        <p>I'm a passionate video editor with 1+ year of experience. I love shaping raw clips into engaging stories with thoughtful cuts, beautiful pacing and a cinematic touch.</p>
+        <p class="signature">Let's create something memorable. ♡</p>
+      </div>
+      <div class="about-facts"><div><b>01+</b><span>Year of experience</span></div><div><b>✦</b><span>Creative storytelling</span></div><div><b>♡</b><span>Detail-focused edits</span></div></div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading"><p class="eyebrow">WHAT I CAN CREATE</p><h2>My <em>Services</em></h2></div>
+      <div class="service-grid">
+        <article class="service-card"><span>▣</span><h3>Wedding Films</h3><p>Emotional highlights, beautiful moments and event edits.</p></article>
+        <article class="service-card"><span>▶</span><h3>Reels & Shorts</h3><p>Engaging short-form videos for social media.</p></article>
+        <article class="service-card"><span>✧</span><h3>Cinematic Edits</h3><p>Visual storytelling, transitions and mood-driven edits.</p></article>
+        <article class="service-card"><span>▤</span><h3>Social Content</h3><p>Product videos, promotional edits and creator content.</p></article>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="work">
+      <div class="portfolio-head"><div class="section-heading"><p class="eyebrow">SELECTED PROJECTS</p><h2>My <em>Portfolio</em></h2><p class="muted">A collection of stories brought to life through editing.</p></div><p class="portfolio-tip">Choose a category to explore</p></div>
+      <div class="filters" id="filters"></div>
+      <div class="project-grid" id="projectGrid"></div>
+      <p class="empty-note" id="emptyNote" hidden>Projects will appear here soon. Check back for new work!</p>
+      <div class="portfolio-foot">YOUR NEXT FAVOURITE VIDEO COULD BE HERE <span>✦</span></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something<br><em>beautiful together.</em></h2><p class="muted">Tell me what you're imagining. I'd love to hear about your project.</p></div>
+      <div class="contact-card">
+        <a id="emailLink" href="#" class="contact-line"><span>✉</span><div><small>EMAIL</small><b id="emailText">Add your email in projects.js</b></div><i>↗</i></a>
+        <a id="instaLink" href="#" class="contact-line"><span>◎</span><div><small>INSTAGRAM</small><b id="instaText">@yourhandle</b></div><i>↗</i></a>
+        <a id="whatsappLink" href="#" class="contact-line"><span>◉</span><div><small>WHATSAPP</small><b id="whatsappText">Add your number in projects.js</b></div><i>↗</i></a>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">▶</span> Edit<span>.</span>Aura</a><span>© <span id="year"></span> Edit.Aura · Made with creativity ♡</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal" id="videoModal" aria-hidden="true"><button class="modal-close" id="modalClose" aria-label="Close video">×</button><div class="modal-content" id="modalContent"></div></div>
+  <script src="projects.js"></script><script src="script.js"></script>
+</body>
+</html>
